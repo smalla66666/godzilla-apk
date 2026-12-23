@@ -133,7 +133,7 @@ class GodzillaWidgetProvider : AppWidgetProvider() {
     when (intent.action) {
       ACTION_NEXT_QUOTE -> nextQuote(ctx)
       ACTION_NEXT_GLOW -> nextGlow(ctx)
-      Intent.ACTION_DATE_CHANGED, Intent.ACTION_TIME_SET, Intent.ACTION_TIMEZONE_CHANGED -> updateAll(ctx)
+      Intent.ACTION_DATE_CHANGED, Intent.ACTION_TIME_CHANGED, Intent.ACTION_TIMEZONE_CHANGED -> updateAll(ctx)
     }
   }
 }
